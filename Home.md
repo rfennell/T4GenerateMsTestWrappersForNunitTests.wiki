@@ -1,0 +1,1 @@
+Extra background and documentation can be found in [this blog post]( http://blogs.blackmarble.co.uk/blogs/rfennell/post/2015/05/07/Generating-MsTest-wrappers-for-nUnit-tests)
